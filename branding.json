@@ -1,0 +1,60 @@
+{
+    "projectName": "Context Engineering for LLMs",
+    "shortName": "context-engineering-for-llms",
+    "tagline": "High-precision Prompt + Context Engineering toolkit for autonomous AI agents",
+    "description": "Comprehensive, system-agnostic patterns for prompt design, retrieval-aware context curation, evaluation loops, and production readiness.",
+    "organization": {
+        "name": "HERE AND NOW AI",
+        "url": "https://github.com/hereandnowai",
+        "website": "https://hereandnowai.com",
+        "email": "info@hereandnowai.com",
+        "mobile": "+91 996 296 1000",
+        "slogan": "designed with passion for innovation"
+    },
+    "repository": {
+        "slug": "hereandnowai/context-engineering-for-llms",
+        "url": "https://github.com/hereandnowai/context-engineering-for-llms"
+    },
+    "license": "MIT",
+    "year": 2025,
+    "links": {
+        "docs": "./README.md",
+        "issues": "https://github.com/hereandnowai/context-engineering-for-llms/issues",
+        "discussions": "https://github.com/hereandnowai/context-engineering-for-llms/discussions",
+        "security": "./SECURITY.md",
+        "contributing": "./CONTRIBUTING.md"
+    },
+    "badges": {
+        "license": "https://img.shields.io/badge/License-MIT-green.svg",
+        "issues": "https://img.shields.io/github/issues/hereandnowai/context-engineering-for-llms",
+        "stars": "https://img.shields.io/github/stars/hereandnowai/context-engineering-for-llms?style=social",
+        "lastCommit": "https://img.shields.io/github/last-commit/hereandnowai/context-engineering-for-llms",
+        "prsWelcome": "https://img.shields.io/badge/PRs-welcome-brightgreen.svg"
+    },
+    "colors": {
+        "primary": "#1C4C96",
+        "accent": "#FF9F1C",
+        "background": "#0F1115"
+    },
+    "brand": {
+        "logo": {
+            "primary": "https://raw.githubusercontent.com/hereandnowai/images/refs/heads/main/logos/logo-of-here-and-now-ai.png",
+            "favicon": "https://raw.githubusercontent.com/hereandnowai/images/refs/heads/main/logos/favicon-logo-with-name.png"
+        },
+        "chatbot": {
+            "avatar": "https://raw.githubusercontent.com/hereandnowai/images/refs/heads/main/logos/caramel.jpeg",
+            "face": "https://raw.githubusercontent.com/hereandnowai/images/refs/heads/main/logos/caramel-face.jpeg"
+        },
+        "social": {
+            "blog": "https://hereandnowai.com/blog",
+            "linkedin": "https://www.linkedin.com/company/hereandnowai/",
+            "instagram": "https://instagram.com/hereandnow_ai",
+            "github": "https://github.com/hereandnowai",
+            "x": "https://x.com/hereandnow_ai",
+            "youtube": "https://youtube.com/@hereandnow_ai"
+        },
+        "altText": "HERE AND NOW AI logo"
+    },
+    "brandingComment": "Do not edit generated branding blocks in markdown directly—adjust branding.json instead and re-run your sync script/tooling.",
+    "generated": "This file can be consumed by scripts to inject consistent branding blocks across markdown documents."
+}
